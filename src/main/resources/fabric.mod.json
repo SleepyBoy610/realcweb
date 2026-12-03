@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "webthrough",
+  "version": "${version}",
+  "name": "Web Through",
+  "description": "Place cobwebs through player/entity hitboxes. Does not change cobweb physics.",
+  "environment": "client",
+  "mixins": [ { "config": "webthrough.mixins.json", "environment": "client" } ],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21" }
+}
