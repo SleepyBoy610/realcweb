@@ -19,11 +19,11 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 25
 
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: ${{ hashFiles('gradlew') == '' && '8.10.2' || '' }}
+          gradle-version: ${{ hashFiles('gradlew') == '' && '9.6.0' || '' }}
 
       - name: Build
         run: |
